@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 5 — Nursing Insurance · Your License, Your Empire</title>
+</head>
+<body style="margin:0;background:#f4f3f0;">
+
+<template id="__bundler_thumbnail" data-bg-color="#0C0C0E">
+  <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1200" height="800" fill="#0C0C0E"/>
+    <path d="M600 250 L720 300 L720 420 Q720 520 600 560 Q480 520 480 420 L480 300 Z" fill="none" stroke="#C8A150" stroke-width="10"/>
+    <path d="M555 410 L588 443 L650 375" fill="none" stroke="#E4C67E" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+</template>
+
+<!-- ============================================================= -->
+<!--  TEACHABLE INSTRUCTIONS                                       -->
+<!--  Open your lesson > add a "Code" / Custom HTML block, then    -->
+<!--  copy EVERYTHING between the two markers below into it.       -->
+<!--  (Do NOT copy the <!DOCTYPE>, <html>, <head> or <body> tags.) -->
+<!-- ============================================================= -->
+
+<!-- ========================== PASTE START ========================== -->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,900;1,500;1,600;1,700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+.yle{
+  --gold:#C8A150;--gold-light:#E4C67E;--gold-deep:#9A7322;
+  --bg:#0C0C0E;--panel:#16161A;--panel-2:#1B1B21;--hair:rgba(255,255,255,.09);
+  --text:#EDEAE3;--muted:#9C988D;--faint:#6E6B63;--white:#FFFFFF;
+  --teal:#3FC7B4;--violet:#9A86F0;--coral:#F0796B;--pink:#E8729F;--sky:#56AEDE;--amber:#E8B24C;--sage:#4FCB93;
+  background:var(--bg);color:var(--text);
+  font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;
+  font-size:18px;line-height:1.82;font-weight:400;-webkit-font-smoothing:antialiased;
+  max-width:880px;width:100%;margin:0 auto;border-radius:22px;overflow:hidden;
+  text-align:left;letter-spacing:.002em;
+}
+.yle *,.yle *::before,.yle *::after{box-sizing:border-box;margin:0;padding:0}
+.yle button{font:inherit;background:none;border:none;color:inherit;cursor:pointer;letter-spacing:inherit}
+.yle a{color:inherit;text-decoration:none}
+.yle ::selection{background:rgba(200,161,80,.3);color:#fff}
+
+.yle-body{padding:6px 44px 76px}
+.yle-read{max-width:660px;margin:0 auto}
+
+.yle-anim .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s cubic-bezier(.2,.6,.2,1),transform .7s cubic-bezier(.2,.6,.2,1)}
+.yle-anim .reveal.visible{opacity:1;transform:none}
+.yle-shown .reveal{opacity:1!important;transform:none!important;transition:none!important}
+.yle-shown .ins-card{opacity:1!important;transform:none!important;transition:none!important}
+
+/* HERO */
+.yle-hero{position:relative;overflow:hidden}
+.yle-hero-bg{position:absolute;inset:0;background:repeating-linear-gradient(135deg,#141419 0,#141419 13px,#191920 13px,#191920 26px)}
+.yle-hero-grad{position:absolute;inset:0;background:radial-gradient(120% 80% at 50% 0%,rgba(200,161,80,.16),transparent 60%),linear-gradient(180deg,rgba(12,12,14,.55) 0%,rgba(12,12,14,.78) 55%,rgba(12,12,14,.97) 100%)}
+.yle-hero-inner{position:relative;z-index:2;padding:86px 40px 78px;text-align:center}
+.cover-eyebrow{font-size:11px;font-weight:600;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);margin-bottom:42px}
+.cover-title-main{font-family:'Playfair Display',serif;font-size:54px;font-weight:900;color:#fff;line-height:1.02;display:block;letter-spacing:-.01em}
+.cover-title-gold{font-family:'Playfair Display',serif;font-size:54px;font-weight:600;font-style:italic;color:var(--gold-light);line-height:1.1;display:block}
+.cover-rule{width:54px;height:1px;background:var(--gold);margin:30px auto}
+.cover-chapter-label{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+.cover-chapter-title{font-family:'Playfair Display',serif;font-size:30px;font-weight:600;color:#fff;line-height:1.25;margin-bottom:28px}
+.cover-quote{font-family:'Playfair Display',serif;font-style:italic;font-size:18px;color:var(--gold-light);max-width:540px;margin:0 auto 34px;line-height:1.6;padding:20px 0;border-top:1px solid rgba(200,161,80,.28);border-bottom:1px solid rgba(200,161,80,.28)}
+.cover-byline{font-size:12px;color:var(--faint);letter-spacing:.08em}
+
+/* SECTION DIVIDER */
+.yle-sec{display:flex;align-items:baseline;gap:16px;margin:78px 0 26px}
+.yle-sec-idx{font-family:'Playfair Display',serif;font-size:16px;font-style:italic;color:var(--gold);flex-shrink:0}
+.yle-sec-label{font-size:11.5px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);white-space:nowrap;flex-shrink:0}
+.yle-sec-line{flex:1;height:1px;background:linear-gradient(90deg,var(--hair),transparent)}
+
+/* TYPE */
+.yle h2{font-family:'Playfair Display',serif;font-size:33px;font-weight:700;color:#fff;line-height:1.18;margin-bottom:22px;letter-spacing:-.01em;text-wrap:balance}
+.yle h3{font-size:13px;font-weight:600;color:var(--gold);letter-spacing:.16em;text-transform:uppercase;margin:34px 0 12px}
+.yle p{margin-bottom:20px;color:var(--text);font-size:18px;line-height:1.82;text-wrap:pretty}
+.yle p strong{color:#fff;font-weight:600}
+.yle-lead{font-size:20px;color:#fff;line-height:1.7}
+
+.callout{border-left:2px solid var(--gold);padding:22px 26px;background:linear-gradient(135deg,rgba(200,161,80,.07),rgba(200,161,80,.02));border-radius:0 10px 10px 0;margin:34px 0;font-size:17px;color:var(--text);line-height:1.7}
+.callout strong{color:var(--gold);font-weight:600;display:block;margin-bottom:8px;font-size:11px;letter-spacing:.18em;text-transform:uppercase}
+.warning-box{border-left:2px solid var(--coral);padding:22px 26px;background:rgba(240,121,107,.06);border-radius:0 10px 10px 0;margin:34px 0;font-size:16.5px;color:var(--text);line-height:1.7}
+.warning-box strong{color:var(--coral);font-weight:600;display:block;margin-bottom:8px;font-size:11px;letter-spacing:.18em;text-transform:uppercase}
+.key-point{background:var(--panel);border:1px solid var(--hair);border-radius:14px;padding:30px 34px;margin:42px 0}
+.key-point p{color:var(--text);font-size:19px;font-weight:400;line-height:1.65;margin:0}
+.key-point p em{color:var(--gold-light);font-style:italic}
+
+ul.clist{list-style:none;margin:18px 0 26px}
+ul.clist li{padding:14px 0 14px 30px;position:relative;font-size:17px;color:var(--text);border-bottom:1px solid var(--hair);line-height:1.6}
+ul.clist li:last-child{border-bottom:none}
+ul.clist li strong{color:#fff;font-weight:600}
+ul.clist li::before{content:'';position:absolute;left:2px;top:24px;width:8px;height:1px;background:var(--gold)}
+
+.fig-label{font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin:0 0 16px;display:flex;align-items:center;gap:12px}
+.fig-label::after{content:'';flex:1;height:1px;background:linear-gradient(90deg,rgba(200,161,80,.3),transparent)}
+
+/* CANVAS */
+.canvas-wrap{background:var(--panel);border:1px solid var(--hair);border-radius:18px;padding:24px;margin:8px 0 8px}
+.canvas-wrap canvas{width:100%;height:auto;display:block;border-radius:12px}
+.canvas-caption{font-size:12.5px;color:var(--muted);text-align:center;margin-top:14px;font-style:italic;line-height:1.5}
+.canvas-controls{display:flex;gap:10px;justify-content:center;margin-top:16px;flex-wrap:wrap}
+.canvas-btn{font-size:12px;font-weight:600;padding:9px 18px;border-radius:22px;border:1px solid var(--hair);background:rgba(255,255,255,.04);color:var(--muted);transition:all .2s}
+.canvas-btn:hover{background:rgba(200,161,80,.1);border-color:rgba(200,161,80,.3);color:var(--text)}
+.canvas-btn.active{background:var(--gold);color:#1a1407;border-color:var(--gold)}
+
+/* SCENARIO */
+.scenario{background:rgba(240,121,107,.05);border:1px solid rgba(240,121,107,.2);border-radius:16px;padding:26px;margin:8px 0}
+.scenario-header{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+.scenario-avatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--coral),#c0493b);display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:20px;font-weight:700;color:#fff;flex-shrink:0}
+.scenario-who{font-size:11px;font-weight:600;color:var(--coral);letter-spacing:.1em;text-transform:uppercase}
+.scenario-what{font-size:12px;color:var(--muted);margin-top:2px}
+.scenario-text{font-size:16px;color:var(--text);line-height:1.8}
+.scenario-text strong{color:#fff;font-weight:600}
+
+/* QUICK CHECK */
+.quick-check{background:var(--panel);border:1px solid var(--hair);border-radius:16px;padding:28px;margin:34px 0}
+.qc-header{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.qc-title{font-family:'Playfair Display',serif;font-size:19px;font-weight:600;color:var(--gold-light)}
+.qc-sub{font-size:12px;color:var(--muted);margin-top:2px}
+.qc-question{font-size:16px;color:#fff;line-height:1.7;margin-bottom:18px;font-weight:500}
+.qc-options{display:flex;flex-direction:column;gap:9px;margin-bottom:14px}
+.qc-option{background:rgba(255,255,255,.03);border:1px solid var(--hair);border-radius:11px;padding:13px 16px;font-size:14.5px;color:var(--text);transition:all .2s;display:flex;align-items:center;gap:12px;text-align:left}
+.qc-option:hover{border-color:rgba(200,161,80,.4);background:rgba(200,161,80,.05)}
+.qc-option.correct{border-color:var(--sage);background:rgba(79,203,147,.12);color:var(--sage)}
+.qc-option.wrong{border-color:var(--coral);background:rgba(240,121,107,.1);color:var(--coral)}
+.qc-option.disabled{pointer-events:none}
+.qc-mark{width:22px;height:22px;border-radius:50%;border:2px solid var(--hair);display:flex;align-items:center;justify-content:center;font-size:11px;flex-shrink:0;color:transparent}
+.qc-option.correct .qc-mark{background:var(--sage);border-color:var(--sage);color:#0c0c0e}
+.qc-option.wrong .qc-mark{background:var(--coral);border-color:var(--coral);color:#0c0c0e}
+.qc-feedback{padding:13px 16px;border-radius:10px;font-size:13.5px;line-height:1.6;display:none;margin-top:6px}
+.qc-feedback.show{display:block}
+.qc-feedback.cfb{background:rgba(79,203,147,.1);border:1px solid rgba(79,203,147,.25);color:var(--sage)}
+.qc-feedback.wfb{background:rgba(240,121,107,.08);border:1px solid rgba(240,121,107,.25);color:var(--coral)}
+.qc-reset{border:1px solid var(--hair);color:var(--muted);font-size:11px;font-weight:600;padding:7px 15px;border-radius:20px;margin-top:12px;transition:all .2s;display:none}
+.qc-reset.show{display:inline-block}
+.qc-reset:hover{border-color:rgba(200,161,80,.4);color:var(--gold)}
+
+/* INS CARDS */
+.ins-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:8px 0}
+.ins-card{background:var(--panel);border:1px solid var(--hair);border-radius:14px;overflow:hidden}
+.yle-anim .ins-card{opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease}
+.yle-anim .ins-card.vis{opacity:1;transform:none}
+.ins-bar{height:3px}
+.ib1{background:var(--violet)}.ib2{background:var(--teal)}.ib3{background:var(--gold)}.ib4{background:var(--coral)}
+.ins-body{padding:20px 18px}
+.ins-idx{font-family:'Playfair Display',serif;font-size:14px;font-style:italic;display:block;margin-bottom:10px}
+.ic-v{color:var(--violet)}.ic-t{color:var(--teal)}.ic-g{color:var(--gold-light)}.ic-c{color:var(--coral)}
+.ins-name{font-size:15px;font-weight:700;color:#fff;margin-bottom:7px;line-height:1.3}
+.ins-desc{font-size:13px;color:var(--muted);line-height:1.6;margin-bottom:12px}
+.ins-cost{font-size:11.5px;font-weight:600;padding:4px 11px;border-radius:20px;display:inline-block}
+.icc1{background:rgba(154,134,240,.14);color:var(--violet)}.icc2{background:rgba(63,199,180,.14);color:var(--teal)}
+.icc3{background:rgba(200,161,80,.14);color:var(--gold-light)}.icc4{background:rgba(240,121,107,.14);color:var(--coral)}
+.ins-providers{margin-top:12px;padding-top:10px;border-top:1px solid var(--hair)}
+.ipl{font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--faint);margin-bottom:6px;display:block;font-weight:600}
+.ip{display:inline-block;font-size:11px;padding:3px 8px;border-radius:10px;background:rgba(255,255,255,.05);color:var(--text);margin:0 3px 3px 0}
+
+/* POLICY CARDS */
+.policy-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:8px 0}
+.pc-card{background:var(--panel);border:1px solid var(--hair);border-radius:14px;overflow:hidden}
+.pc-top{padding:16px 18px}
+.pc-top.p1{background:linear-gradient(135deg,rgba(154,134,240,.16),transparent)}
+.pc-top.p2{background:linear-gradient(135deg,rgba(63,199,180,.16),transparent)}
+.pc-name{font-family:'Playfair Display',serif;font-size:18px;font-weight:700;margin-bottom:4px}
+.p1 .pc-name{color:var(--violet)}.p2 .pc-name{color:var(--teal)}
+.pc-sub{font-size:11px;color:var(--muted);line-height:1.4}
+.pc-body{padding:14px 18px}
+.pc-row{padding:9px 0;border-bottom:1px solid var(--hair);font-size:12.5px;color:var(--muted);display:flex;gap:9px;line-height:1.5}
+.pc-row:last-child{border-bottom:none}
+.pc-dot{width:5px;height:5px;border-radius:50%;flex-shrink:0;margin-top:7px}
+.p1 .pc-dot{background:var(--violet)}.p2 .pc-dot{background:var(--teal)}
+
+/* BUDGET CALC */
+.budget-calc{background:var(--panel);border:1px solid var(--hair);border-radius:18px;padding:30px 28px;margin:8px 0}
+.bc-title{font-family:'Playfair Display',serif;font-size:22px;font-weight:700;color:var(--gold-light);margin-bottom:5px}
+.bc-sub{font-size:13px;color:var(--muted);margin-bottom:22px;line-height:1.55}
+.bc-items{display:flex;flex-direction:column;gap:9px;margin-bottom:20px}
+.bc-item{display:flex;align-items:center;gap:13px;padding:14px 16px;border-radius:11px;border:1px solid var(--hair);background:rgba(255,255,255,.025);transition:all .2s;user-select:none}
+.bc-item:hover{border-color:rgba(200,161,80,.3)}
+.bc-item.on{border-color:rgba(200,161,80,.4);background:rgba(200,161,80,.07)}
+.bc-cb{width:20px;height:20px;border-radius:5px;border:2px solid var(--hair);display:flex;align-items:center;justify-content:center;font-size:11px;flex-shrink:0;transition:all .2s;color:transparent}
+.bc-item.on .bc-cb{background:var(--gold);border-color:var(--gold);color:#1a1407}
+.bc-lbl{font-size:13.5px;font-weight:500;color:#fff;flex:1;line-height:1.4}
+.bc-cost{font-size:13.5px;font-weight:700;color:var(--muted);white-space:nowrap}
+.bc-item.on .bc-cost{color:var(--gold-light)}
+.bc-total{border-top:1px solid rgba(200,161,80,.2);padding-top:16px;display:flex;justify-content:space-between;align-items:flex-end;gap:14px}
+.bc-tlbl{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.bc-tval{font-family:'Playfair Display',serif;font-size:34px;font-weight:900;color:#fff;line-height:1}
+.bc-mo{font-size:12px;color:var(--muted);margin-top:6px}
+.bc-ded{font-size:11px;color:var(--sage);margin-top:5px}
+
+/* TOC / OBJECTIVE / DASHBOARD / WORKBOOK / SHIFT / SUMMARY / ACTION / RJ / CTA */
+.toc-panel{background:var(--panel);border-radius:18px;padding:30px;margin:0 0 12px;border:1px solid var(--hair)}
+.toc-panel-title{font-family:'Playfair Display',serif;font-size:24px;font-weight:600;color:#fff;margin-bottom:6px}
+.toc-panel-sub{font-size:14.5px;color:var(--muted);margin-bottom:22px;line-height:1.55}
+.toc-items{display:flex;flex-direction:column;gap:9px}
+.toc-item{display:flex;align-items:center;gap:16px;padding:14px 16px;background:rgba(255,255,255,.025);border-radius:11px;border:1px solid var(--hair);transition:all .2s}
+.toc-item:hover{border-color:rgba(200,161,80,.32);background:rgba(200,161,80,.05)}
+.toc-idx{font-family:'Playfair Display',serif;font-size:15px;font-style:italic;color:var(--gold);min-width:26px}
+.toc-info{flex:1}
+.toc-t{font-size:14.5px;font-weight:600;color:var(--text);display:block}
+.toc-s{font-size:12.5px;color:var(--muted);display:block;margin-top:2px}
+.toc-arr{color:var(--gold);font-size:15px}
+
+.obj-panel{background:var(--panel);border-radius:18px;padding:34px 30px;margin:8px 0 14px;border:1px solid var(--hair)}
+.obj-kicker{font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
+.obj-title{font-family:'Playfair Display',serif;font-size:25px;font-weight:600;color:#fff;margin-bottom:16px;line-height:1.32}
+.obj-text{font-size:15.5px;color:var(--muted);line-height:1.7;margin-bottom:24px}
+.obj-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-bottom:24px}
+.obj-stat{text-align:center;padding:20px 8px;background:rgba(255,255,255,.025);border-radius:12px;border:1px solid var(--hair)}
+.obj-stat b{font-family:'Playfair Display',serif;font-size:25px;font-weight:900;display:block;margin-bottom:6px}
+.os1 b{color:var(--violet)}.os2 b{color:var(--gold-light)}.os3 b{color:var(--teal)}.os4 b{color:var(--coral)}
+.obj-stat small{font-size:11px;color:var(--muted);letter-spacing:.02em}
+.obj-note{background:rgba(255,255,255,.025);border-radius:11px;padding:18px 20px;border:1px solid var(--hair)}
+.obj-note-label{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);margin-bottom:9px;font-weight:600}
+.obj-note p{font-size:14px;color:var(--muted);line-height:1.6;margin:0}
+
+.lesson-dash{background:var(--panel);border-radius:18px;padding:30px;margin:0 0 12px;border:1px solid var(--hair)}
+.ld-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:16px;flex-wrap:wrap;gap:12px}
+.ld-label{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.ld-chips{display:flex;gap:8px;flex-wrap:wrap}
+.ld-chip{font-size:11px;font-weight:500;padding:6px 13px;border-radius:20px;background:rgba(255,255,255,.04);border:1px solid var(--hair);color:var(--muted);display:flex;align-items:center;gap:7px}
+.ld-dot{width:5px;height:5px;border-radius:50%;background:var(--gold)}
+.ld-sub{font-size:14.5px;color:var(--muted);margin-bottom:20px;line-height:1.6}
+.int-cards{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+.int-card{border-radius:14px;padding:20px 18px;border:1px solid var(--hair);background:rgba(255,255,255,.025);transition:all .25s;text-align:left}
+.int-card:hover{border-color:rgba(200,161,80,.32)}
+.int-card.selected{border-color:var(--gold);background:rgba(200,161,80,.07)}
+.int-idx{font-family:'Playfair Display',serif;font-size:15px;font-style:italic;color:var(--gold);display:block;margin-bottom:10px}
+.int-title{font-size:13px;font-weight:600;color:#fff;margin-bottom:7px;line-height:1.3}
+.int-text{font-size:12.5px;color:var(--muted);line-height:1.55}
+
+.wb-section{background:var(--panel);border:1px solid var(--hair);border-radius:18px;padding:30px;margin:0 0 12px}
+.wb-hdr{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:7px;font-weight:600}
+.wb-title{font-family:'Playfair Display',serif;font-size:23px;font-weight:600;color:#fff;margin-bottom:14px}
+.wb-intro{font-size:14.5px;color:var(--muted);margin-bottom:22px;line-height:1.62}
+.wb-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.wb-field{display:flex;flex-direction:column;gap:8px}
+.wb-lbl{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.wb-area{min-height:88px;width:100%;background:rgba(255,255,255,.04);border:1px solid var(--hair);border-radius:10px;padding:13px 15px;font-family:'Inter',sans-serif;font-size:14.5px;color:var(--text);line-height:1.6;resize:vertical;outline:none;transition:border-color .2s,box-shadow .2s}
+.wb-area:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(200,161,80,.12)}
+.wb-area::placeholder{color:var(--faint);font-size:13px}
+.wb-saved{font-size:10.5px;color:var(--muted);margin-top:12px;text-align:right;opacity:0;transition:opacity .3s;letter-spacing:.04em}
+.wb-saved.show{opacity:1}
+
+.shift-section{margin:0 0 12px}
+.shift-lbl{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:9px;font-weight:600}
+.shift-sub{font-size:14.5px;color:var(--muted);margin-bottom:18px;line-height:1.55}
+.shift-cards-row{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px}
+.shift-c{border-radius:14px;overflow:hidden;border:1px solid var(--hair);background:var(--panel);transition:all .3s;display:flex;flex-direction:column}
+.shift-c:hover{border-color:rgba(200,161,80,.32)}
+.shift-c.flipped{border-color:var(--gold);background:linear-gradient(135deg,rgba(200,161,80,.1),var(--panel))}
+.shift-face{padding:18px;flex:1;display:flex;flex-direction:column;gap:10px}
+.st-old{background:rgba(240,121,107,.13);color:var(--coral);font-size:9px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;padding:4px 10px;border-radius:20px;width:fit-content}
+.st-new{background:rgba(79,203,147,.14);color:var(--sage);font-size:9px;font-weight:600;letter-spacing:.15em;text-transform:uppercase;padding:4px 10px;border-radius:20px;display:none;width:fit-content}
+.shift-c.flipped .st-old{display:none}
+.shift-c.flipped .st-new{display:inline-block}
+.shift-thinking{font-family:'Playfair Display',serif;font-size:15px;font-weight:600;color:#fff;line-height:1.35;flex:1}
+.shift-hint{font-size:10px;color:var(--faint);letter-spacing:.04em}
+.shift-c.flipped .shift-hint{display:none}
+.shift-check{width:24px;height:24px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--gold-light));display:flex;align-items:center;justify-content:center;font-size:12px;color:#1a1407;opacity:0;transform:scale(.6);transition:all .3s;align-self:flex-end;margin-top:auto}
+.shift-c.flipped .shift-check{opacity:1;transform:scale(1)}
+
+.summary-box{background:var(--panel);border-radius:18px;padding:38px 34px;margin:8px 0 12px;border:1px solid var(--hair)}
+.summary-title{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:26px;font-weight:600}
+.summary-item{display:flex;gap:18px;align-items:flex-start;margin-bottom:18px;padding-bottom:18px;border-bottom:1px solid var(--hair)}
+.summary-item:last-child{margin-bottom:0;padding-bottom:0;border-bottom:none}
+.sum-bullet{width:28px;height:28px;border-radius:50%;background:var(--gold);flex-shrink:0;display:flex;align-items:center;justify-content:center;font-family:'Playfair Display',serif;font-size:13px;font-weight:700;color:#1a1407;margin-top:2px}
+.sum-text{font-size:16px;color:var(--text);line-height:1.6}
+.sum-text strong{color:var(--gold-light);font-weight:600}
+
+.action-mission{background:linear-gradient(135deg,var(--panel),#1a140a);border:1px solid rgba(200,161,80,.25);border-radius:18px;padding:30px;margin:8px 0 12px}
+.am-lbl{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:7px;font-weight:600}
+.am-title{font-family:'Playfair Display',serif;font-size:21px;font-weight:600;color:#fff;margin-bottom:5px}
+.am-sub{font-size:14.5px;color:var(--muted);margin-bottom:18px;line-height:1.55}
+.am-area{width:100%;min-height:72px;background:rgba(255,255,255,.05);border:1px solid rgba(200,161,80,.28);border-radius:10px;padding:14px 16px;font-family:'Inter',sans-serif;font-size:15px;color:var(--text);line-height:1.6;resize:vertical;outline:none}
+.am-area:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(200,161,80,.12)}
+.am-area::placeholder{color:var(--faint);font-size:14px}
+
+.rj{background:var(--panel);border:1px solid var(--hair);border-radius:18px;padding:30px;margin:24px 0 0}
+.rj-lbl{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:7px;font-weight:600}
+.rj-title{font-family:'Playfair Display',serif;font-size:22px;font-weight:600;color:#fff;margin-bottom:16px;line-height:1.32}
+.rj-area{width:100%;min-height:100px;background:rgba(255,255,255,.04);border:1px solid var(--hair);border-radius:10px;padding:14px 16px;font-family:'Inter',sans-serif;font-size:15px;color:var(--text);line-height:1.7;resize:vertical;outline:none}
+.rj-area:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(200,161,80,.12)}
+.rj-area::placeholder{color:var(--faint);font-size:14px}
+.rj-note{font-size:12px;color:var(--faint);margin-top:12px;line-height:1.5}
+
+.chapter-cta{background:linear-gradient(135deg,var(--panel),#1a140a);border:1px solid rgba(200,161,80,.3);border-radius:18px;padding:42px 34px;text-align:center;margin:46px 0 0}
+.cta-pre{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--faint);margin-bottom:10px;font-weight:600}
+.cta-title{font-family:'Playfair Display',serif;font-size:29px;font-weight:600;color:var(--gold-light);margin-bottom:10px;line-height:1.22}
+.cta-sub{font-size:14.5px;color:var(--muted);margin:0}
+.footer-credit{text-align:center;font-size:12px;color:var(--faint);padding:46px 0 8px;line-height:1.75;border-top:1px solid var(--hair);margin-top:52px}
+
+/* RESPONSIVE */
+@media (max-width:680px){
+  .yle{font-size:17px;border-radius:0}
+  .yle-body{padding:6px 20px 56px}
+  .yle-hero-inner{padding:64px 22px 56px}
+  .cover-title-main,.cover-title-gold{font-size:38px}
+  .cover-chapter-title{font-size:24px}
+  .cover-quote{font-size:16px}
+  .yle h2{font-size:26px}
+  .ins-grid,.policy-grid,.int-cards,.shift-cards-row{grid-template-columns:1fr}
+  .obj-stats,.wb-grid{grid-template-columns:1fr 1fr}
+  .canvas-wrap{padding:16px}
+}
+@media (max-width:440px){
+  .obj-stats,.wb-grid{grid-template-columns:1fr}
+}
+</style>
+
+<div class="yle" id="yleRoot">
+
+  <!-- HERO -->
+  <div class="yle-hero">
+    <div class="yle-hero-bg"></div>
+    <div class="yle-hero-grad"></div>
+    <div class="yle-hero-inner">
+      <div class="cover-eyebrow">Nurse Empire Academy · nurseempire.health</div>
+      <span class="cover-title-main">YOUR LICENSE,</span>
+      <span class="cover-title-gold">Your Empire</span>
+      <div class="cover-rule"></div>
+      <div class="cover-chapter-label">Chapter 5</div>
+      <div class="cover-chapter-title">Nursing Insurance</div>
+      <div class="cover-quote">"You built the business. Now protect it."</div>
+      <div class="cover-byline">Alexandra Desbas, MSN, RN · Nurse Empire Academy</div>
+    </div>
+  </div>
+
+  <div class="yle-body">
+
+    <!-- DASHBOARD -->
+    <div class="lesson-dash reveal">
+      <div class="ld-header">
+        <div class="ld-label">Chapter 5 Dashboard</div>
+        <div class="ld-chips">
+          <div class="ld-chip"><div class="ld-dot"></div>The Gap</div>
+          <div class="ld-chip"><div class="ld-dot"></div>Coverage</div>
+          <div class="ld-chip"><div class="ld-dot"></div>Policy Types</div>
+          <div class="ld-chip"><div class="ld-dot"></div>Budget</div>
+        </div>
+      </div>
+      <div class="ld-sub">Before you begin — name where you are. This chapter stands between your personal assets and an $18,000 surprise.</div>
+      <div class="int-cards">
+        <button class="int-card" id="int-gap" onclick="yleInt(this,'gap')">
+          <span class="int-idx">01</span>
+          <div class="int-title">I want to understand the gap</div>
+          <div class="int-text">I assumed my employer covered me. I want to see exactly where that coverage ends and mine has to begin.</div>
+        </button>
+        <button class="int-card" id="int-pick" onclick="yleInt(this,'pick')">
+          <span class="int-idx">02</span>
+          <div class="int-title">I want to pick my coverage</div>
+          <div class="int-text">I want to know which of the four coverage types I actually need based on how I practice.</div>
+        </button>
+        <button class="int-card" id="int-cover" onclick="yleInt(this,'cover')">
+          <span class="int-idx">03</span>
+          <div class="int-title">I'm ready to get covered today</div>
+          <div class="int-text">I have independent work coming. I want to apply for professional liability before my first client.</div>
+        </button>
+      </div>
+    </div>
+
+    <!-- WORKBOOK -->
+    <div class="wb-section reveal">
+      <div class="wb-hdr">Chapter 5 Workbook</div>
+      <div class="wb-title">Your Protection Plan</div>
+      <div class="wb-intro">Use these fields to turn this chapter into a policy you actually buy. Pair them with the budget builder below. Notes save automatically to your browser.</div>
+      <div class="wb-grid">
+        <div class="wb-field">
+          <label class="wb-lbl">My Independent Work Types</label>
+          <textarea class="wb-area" data-key="worktypes" placeholder="LNC, PRN, telehealth, concierge, consulting — what will you actually do outside your W-2?" oninput="yleSave('worktypes',this.value)"></textarea>
+        </div>
+        <div class="wb-field">
+          <label class="wb-lbl">The Coverage Types I Need</label>
+          <textarea class="wb-area" data-key="coverage" placeholder="Professional liability (everyone) + any of: general, cyber, disability. Which apply to you?" oninput="yleSave('coverage',this.value)"></textarea>
+        </div>
+        <div class="wb-field">
+          <label class="wb-lbl">My Liability Provider + Apply Date</label>
+          <textarea class="wb-area" data-key="provider" placeholder="NSO, Proliability, or CM&F — and the date you'll apply (~10 minutes online)." oninput="yleSave('provider',this.value)"></textarea>
+        </div>
+        <div class="wb-field">
+          <label class="wb-lbl">Claims-Made or Occurrence?</label>
+          <textarea class="wb-area" data-key="policytype" placeholder="Your choice — and if claims-made, your note to buy tail coverage before ever cancelling." oninput="yleSave('policytype',this.value)"></textarea>
+        </div>
+        <div class="wb-field" style="grid-column:1/-1">
+          <label class="wb-lbl">My Total Annual Insurance Budget</label>
+          <textarea class="wb-area" data-key="budget" placeholder="The number from the budget builder below — and a reminder that it's 100% tax deductible." oninput="yleSave('budget',this.value)" style="min-height:64px"></textarea>
+        </div>
+      </div>
+      <div class="wb-saved" id="wbSaved">&#x2713; Notes saved to your browser</div>
+    </div>
+
+    <!-- EMPIRE SHIFT -->
+    <div class="shift-section reveal">
+      <div class="shift-lbl">Empire Shift</div>
+      <div class="shift-sub">Click each card to replace the dangerous assumption with the protected reality. Cards stay flipped when you return.</div>
+      <div class="shift-cards-row">
+        <div class="shift-c" onclick="yleFlip(this)">
+          <div class="shift-face">
+            <span class="st-old">Old Thinking</span><span class="st-new">New Thinking &#x2713;</span>
+            <div class="shift-thinking" data-old="My hospital's malpractice policy covers me" data-new="Employer coverage ends the moment I work outside my W-2 role — one LNC case, one PRN shift, and I'm on my own">My hospital's malpractice policy covers me</div>
+            <div class="shift-hint">Tap to shift &rarr;</div>
+            <div class="shift-check">&#x2713;</div>
+          </div>
+        </div>
+        <div class="shift-c" onclick="yleFlip(this)">
+          <div class="shift-face">
+            <span class="st-old">Old Thinking</span><span class="st-new">New Thinking &#x2713;</span>
+            <div class="shift-thinking" data-old="Insurance is an expensive overhead I'll deal with later" data-new="Professional liability is about $110/year and 100% tax deductible — it's the cheapest protection I'll ever buy">Insurance is an expensive overhead I'll deal with later</div>
+            <div class="shift-hint">Tap to shift &rarr;</div>
+            <div class="shift-check">&#x2713;</div>
+          </div>
+        </div>
+        <div class="shift-c" onclick="yleFlip(this)">
+          <div class="shift-face">
+            <span class="st-old">Old Thinking</span><span class="st-new">New Thinking &#x2713;</span>
+            <div class="shift-thinking" data-old="I'll get coverage once I actually have clients" data-new="I get covered before my first client — the gap between 'I should' and 'I did' is exactly where liability lives">I'll get coverage once I actually have clients</div>
+            <div class="shift-hint">Tap to shift &rarr;</div>
+            <div class="shift-check">&#x2713;</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- TOC -->
+    <div class="toc-panel reveal">
+      <div class="toc-panel-title">Table of Contents</div>
+      <div class="toc-panel-sub">Move through once as a class, then return to any section when you are ready to act.</div>
+      <div class="toc-items">
+        <a class="toc-item" data-target="objective"><span class="toc-idx">00</span><div class="toc-info"><span class="toc-t">Chapter Objective</span><span class="toc-s">What you will protect by the end of this chapter</span></div><span class="toc-arr">&rarr;</span></a>
+        <a class="toc-item" data-target="s00"><span class="toc-idx">01</span><div class="toc-info"><span class="toc-t">The $110 Decision</span><span class="toc-s">Watch the story first — 90 seconds</span></div><span class="toc-arr">&rarr;</span></a>
+        <a class="toc-item" data-target="s01"><span class="toc-idx">02</span><div class="toc-info"><span class="toc-t">The Coverage Gap</span><span class="toc-s">Where employer coverage ends</span></div><span class="toc-arr">&rarr;</span></a>
+        <a class="toc-item" data-target="s02"><span class="toc-idx">03</span><div class="toc-info"><span class="toc-t">Professional Liability</span><span class="toc-s">Your most important policy</span></div><span class="toc-arr">&rarr;</span></a>
+        <a class="toc-item" data-target="s03"><span class="toc-idx">04</span><div class="toc-info"><span class="toc-t">The Other Three Coverages</span><span class="toc-s">Build your protection shield</span></div><span class="toc-arr">&rarr;</span></a>
+        <a class="toc-item" data-target="s04"><span class="toc-idx">05</span><div class="toc-info"><span class="toc-t">Claims-Made vs Occurrence</span><span class="toc-s">The concept that saves you later</span></div><span class="toc-arr">&rarr;</span></a>
+        <a class="toc-item" data-target="s05"><span class="toc-idx">06</span><div class="toc-info"><span class="toc-t">Build Your Budget</span><span class="toc-s">Your annual number, live</span></div><span class="toc-arr">&rarr;</span></a>
+      </div>
+    </div>
+
+    <!-- OBJECTIVE -->
+    <div class="obj-panel reveal" id="objective">
+      <div class="obj-kicker">Chapter 5 Objective</div>
+      <div class="obj-title">By the end of this chapter, you will know exactly what coverage you need — and have a plan to buy it before your first client.</div>
+      <div class="obj-text">We start with the coverage gap that catches nearly every new independent nurse, then cover professional liability (the one policy everyone needs), the three coverages that join it depending on how you practice, the claims-made vs occurrence distinction that prevents the most expensive surprise in independent nursing, and a live budget builder for your annual number.</div>
+      <div class="obj-stats">
+        <div class="obj-stat os1"><b>~$110</b><small>Per Year to Start</small></div>
+        <div class="obj-stat os2"><b>4</b><small>Coverage Types</small></div>
+        <div class="obj-stat os3"><b>10 min</b><small>To Apply</small></div>
+        <div class="obj-stat os4"><b>100%</b><small>Tax Deductible</small></div>
+      </div>
+      <div class="obj-note">
+        <div class="obj-note-label">How to use this chapter</div>
+        <p>Watch the 90-second story first — it makes the rest land. Then use the interactive shield and budget builder to decide your exact coverage. The single most important action: apply for professional liability before your first independent engagement, not after.</p>
+      </div>
+    </div>
+
+    <!-- SECTION 00 — HOOK -->
+    <div id="s00"></div>
+    <div class="yle-sec"><span class="yle-sec-idx">01</span><span class="yle-sec-label">The $110 Decision</span><span class="yle-sec-line"></span></div>
+    <div class="yle-read">
+      <h2>Watch This First — Before You Read Anything</h2>
+      <p class="yle-lead">This 90-second animation shows exactly what happens without independent coverage — and exactly how to prevent it for about $110 a year.</p>
+    </div>
+    <div class="fig-label reveal">Figure 1 — The Story of One $110 Decision (Animated)</div>
+    <div class="canvas-wrap reveal">
+      <canvas id="hookC" width="720" height="380"></canvas>
+      <div class="canvas-controls">
+        <button class="canvas-btn active" onclick="playHook()">&#9654; Play Story</button>
+        <button class="canvas-btn" onclick="resetHook()">&#8635; Replay</button>
+      </div>
+      <div class="canvas-caption">Press play to watch the full arc — from employer shield, to the gap, to $110/year protection.</div>
+    </div>
+
+    <!-- SECTION 01 — THE GAP -->
+    <div id="s01"></div>
+    <div class="yle-sec"><span class="yle-sec-idx">02</span><span class="yle-sec-label">The Coverage Gap</span><span class="yle-sec-line"></span></div>
+    <div class="yle-read">
+      <h2>The Coverage Gap Nobody Warns You About</h2>
+    </div>
+    <div class="scenario reveal">
+      <div class="scenario-header">
+        <div class="scenario-avatar">M</div>
+        <div>
+          <div class="scenario-who">Meet Nurse Maya</div>
+          <div class="scenario-what">10-year OR nurse · Houston, TX · Just took her first 1099 contract</div>
+        </div>
+      </div>
+      <div class="scenario-text">
+        Maya has been an OR nurse for ten years. Sharp, experienced, ready to build. She lands her first LNC case — $300 for four hours reviewing a surgical file. She sets up her LLC. Does the work. Sends the invoice.<br><br>
+        Three months later a complaint is filed against her by opposing counsel claiming her review contained professional errors.<br><br>
+        <strong>She calls her hospital's malpractice carrier. They tell her what she never thought to ask: "That independent contract work is not covered by our policy."</strong><br><br>
+        Legal defense costs: $18,000. Paid out of pocket. For a $300 case.
+      </div>
+    </div>
+    <div class="yle-read">
+      <p>Maya's story is not unusual. It is the most common version of what happens when nurses start independent work without checking the coverage gap. And the part that is genuinely hard to accept: it is prevented by a $110/year policy.</p>
+    </div>
+
+    <div class="fig-label reveal">Figure 2 — Where Your Coverage Ends and Yours Must Begin</div>
+    <div class="canvas-wrap reveal">
+      <canvas id="gapC" width="720" height="190"></canvas>
+      <div class="canvas-caption">No overlap. No grace period. No bridge. The moment you step outside your W-2 role, the employer policy ends.</div>
+    </div>
+
+    <div class="warning-box reveal">
+      <strong>The Rule — No Exceptions</strong>
+      Your employer's malpractice insurance covers you only while performing work as their W-2 employee. One PRN shift at another facility. One LNC case. One telehealth consult on a different platform. None of it is covered the moment it happens outside your employment relationship. You need your own policy first.
+    </div>
+
+    <!-- QUICK CHECK 1 -->
+    <div class="quick-check reveal">
+      <div class="qc-header"><div><div class="qc-title">Quick Check 1</div><div class="qc-sub">Active recall — test what you just learned before moving on</div></div></div>
+      <div class="qc-question">Nurse Maya took an LNC case while still employed full-time at her hospital. Was she covered by the hospital's malpractice policy for that case?</div>
+      <div class="qc-options" id="qc1-opts">
+        <div class="qc-option" onclick="checkA(this,'qc1',false)"><div class="qc-mark"></div>Yes — she was a current employee so coverage extended to all her nursing work</div>
+        <div class="qc-option" onclick="checkA(this,'qc1',true)"><div class="qc-mark"></div>No — hospital policies cover only work performed as a W-2 employee of that hospital</div>
+        <div class="qc-option" onclick="checkA(this,'qc1',false)"><div class="qc-mark"></div>Partially — the hospital covers the first $10,000 of legal costs for any RN on staff</div>
+      </div>
+      <div class="qc-feedback cfb" id="qc1-c">&#10003; Correct. Hospital malpractice policies are employer-specific. They cover employee actions in the course of employment — period. Independent contract work falls completely outside that coverage regardless of your employment status elsewhere.</div>
+      <div class="qc-feedback wfb" id="qc1-w">Not quite. Hospital malpractice coverage is tied strictly to your W-2 role at that employer. The moment you perform nursing services outside that relationship — even one LNC case review — you are unprotected by that policy. Maya paid $18,000 out of pocket because of this exact assumption.</div>
+      <button class="qc-reset" id="qc1-r" onclick="resetQ('qc1')">Try Again</button>
+    </div>
+
+    <!-- SECTION 02 — PROFESSIONAL LIABILITY -->
+    <div id="s02"></div>
+    <div class="yle-sec"><span class="yle-sec-idx">03</span><span class="yle-sec-label">Professional Liability</span><span class="yle-sec-line"></span></div>
+    <div class="yle-read">
+      <h2>Professional Liability — Your Most Important Policy</h2>
+      <p>Professional liability insurance — malpractice coverage — protects you against claims that you failed to meet the nursing standard of care in your independent practice. It is the foundational policy every nurse entrepreneur needs, and the one that costs less than almost anyone expects.</p>
+    </div>
+
+    <div class="fig-label reveal">Figure 3 — Professional Liability: What It Covers &amp; What It Costs</div>
+    <div class="canvas-wrap reveal">
+      <canvas id="liabC" width="720" height="300"></canvas>
+      <div class="canvas-caption">Professional liability is the foundation. Everything else builds on top of it.</div>
+    </div>
+
+    <div class="yle-read">
+      <h3>Who Needs It Immediately</h3>
+      <ul class="clist">
+        <li><strong>Legal Nurse Consultants</strong> — reviewing medical records for attorneys on any side of a case.</li>
+        <li><strong>Per Diem and PRN nurses</strong> — working at any facility beyond your primary W-2 employer.</li>
+        <li><strong>Telehealth nurses</strong> — providing clinical advice, triage, or guidance outside your W-2 role.</li>
+        <li><strong>Concierge nurses</strong> — direct patient care under independent contracts.</li>
+        <li><strong>Clinical consultants</strong> — advising companies on clinical workflow, documentation, or AI tools.</li>
+      </ul>
+    </div>
+
+    <div class="callout">
+      <strong>The Number That Surprises Every Nurse</strong>
+      Individual professional liability insurance through NSO costs approximately $100–$120 per year for most RNs in non-high-risk specialties. That is less than $10 per month. Less than a single co-pay. For the protection that stands between your personal assets and an $18,000 legal defense. Apply online at NSO.com in about 10 minutes.
+    </div>
+
+    <!-- SECTION 03 — THE OTHER THREE -->
+    <div id="s03"></div>
+    <div class="yle-sec"><span class="yle-sec-idx">04</span><span class="yle-sec-label">The Other Three Coverages</span><span class="yle-sec-line"></span></div>
+    <div class="yle-read">
+      <h2>The Other Three Coverage Types</h2>
+      <p>Professional liability is mandatory for everyone. Depending on how you practice, one or more of these three belong in your protection plan alongside it.</p>
+    </div>
+
+    <div class="ins-grid reveal" id="insGrid">
+      <div class="ins-card"><div class="ins-bar ib1"></div><div class="ins-body"><span class="ins-idx ic-v">01</span><div class="ins-name">General Liability</div><div class="ins-desc">Covers bodily injury and property damage from your business operations. If a client is injured at your location or you damage property during an engagement — this pays.</div><span class="ins-cost icc1">$400–$1,000/year</span><div class="ins-providers"><span class="ipl">Providers</span><span class="ip">Next Insurance</span><span class="ip">Hiscox</span><span class="ip">BOP Bundle</span></div></div></div>
+      <div class="ins-card"><div class="ins-bar ib2"></div><div class="ins-body"><span class="ins-idx ic-t">02</span><div class="ins-name">Cyber Liability</div><div class="ins-desc">Covers HIPAA breach costs, regulatory fines, patient notification, and legal defense if PHI is compromised. Essential for any nurse handling digital patient data remotely.</div><span class="ins-cost icc2">$500–$2,000/year</span><div class="ins-providers"><span class="ipl">Options</span><span class="ip">Coalition</span><span class="ip">Embroker</span><span class="ip">BOP Rider</span></div></div></div>
+      <div class="ins-card" style="grid-column:1/-1"><div class="ins-bar ib4"></div><div class="ins-body"><span class="ins-idx ic-c">03</span><div class="ins-name">Disability Insurance — Your Income When You Cannot Practice</div><div class="ins-desc">As a 1099 nurse, no employer provides this. Disability insurance replaces 60–70% of your income if illness or injury prevents you from working. Choose <strong>own-occupation</strong> coverage — it pays if you specifically cannot do nursing, not just any job. Buy while you are healthy — eligibility is health-dependent. Nursing creates real physical risk.</div><span class="ins-cost icc4">~2–3% of income/year · Guardian, Principal, MassMutual</span></div></div>
+    </div>
+
+    <div class="fig-label reveal">Figure 4 — Your Interactive Protection Shield</div>
+    <div class="canvas-wrap reveal">
+      <canvas id="shC" width="720" height="380"></canvas>
+      <div class="canvas-controls" id="shBtns">
+        <button class="canvas-btn" onclick="addL(0)">+ Professional Liability</button>
+        <button class="canvas-btn" onclick="addL(1)">+ General Liability</button>
+        <button class="canvas-btn" onclick="addL(2)">+ Cyber Liability</button>
+        <button class="canvas-btn" onclick="addL(3)">+ Disability</button>
+        <button class="canvas-btn" onclick="resetSh()">&#8635; Reset</button>
+      </div>
+      <div class="canvas-caption">Click each type to add it. Watch your protection grow layer by layer, with the annual cost updating in real time.</div>
+    </div>
+
+    <!-- QUICK CHECK 2 -->
+    <div class="quick-check reveal">
+      <div class="qc-header"><div><div class="qc-title">Quick Check 2</div><div class="qc-sub">One question — what did you just learn?</div></div></div>
+      <div class="qc-question">Maya does all her LNC work remotely. She receives case files via email that include patient names and medical record numbers. Beyond professional liability, what additional coverage does she specifically need?</div>
+      <div class="qc-options" id="qc2-opts">
+        <div class="qc-option" onclick="checkA(this,'qc2',false)"><div class="qc-mark"></div>General liability — because she works from a home office</div>
+        <div class="qc-option" onclick="checkA(this,'qc2',true)"><div class="qc-mark"></div>Cyber liability — because she receives and handles PHI electronically</div>
+        <div class="qc-option" onclick="checkA(this,'qc2',false)"><div class="qc-mark"></div>No additional coverage — professional liability covers all digital work</div>
+      </div>
+      <div class="qc-feedback cfb" id="qc2-c">&#10003; Exactly. Any time you handle PHI electronically — patient names in emailed case files count — you have a cyber liability exposure. A HIPAA breach, ransomware, or even an accidental forward to the wrong email can trigger regulatory fines and notification costs. Cyber liability covers that. Professional liability does not.</div>
+      <div class="qc-feedback wfb" id="qc2-w">Not quite. The key detail is electronic PHI. Patient names in emailed case files create a cyber liability exposure — not a general liability one. Professional liability covers clinical professional errors. Cyber liability covers data breaches and HIPAA incidents. Different risks, different policies.</div>
+      <button class="qc-reset" id="qc2-r" onclick="resetQ('qc2')">Try Again</button>
+    </div>
+
+    <!-- SECTION 04 — POLICY TYPES -->
+    <div id="s04"></div>
+    <div class="yle-sec"><span class="yle-sec-idx">05</span><span class="yle-sec-label">Claims-Made vs Occurrence</span><span class="yle-sec-line"></span></div>
+    <div class="yle-read">
+      <h2>Claims-Made vs Occurrence — The Concept That Saves You Later</h2>
+      <p>When you shop for malpractice insurance you will see two policy types. Most nurses never understand this distinction until they need to file a claim — which is exactly the wrong moment to learn it.</p>
+    </div>
+
+    <div class="fig-label reveal">Figure 5 — How Each Policy Type Handles a Claim Over Time</div>
+    <div class="canvas-wrap reveal">
+      <canvas id="polC" width="720" height="300"></canvas>
+      <div class="canvas-controls">
+        <button class="canvas-btn active" id="cBtn" onclick="showPol('claims')">Claims-Made</button>
+        <button class="canvas-btn" id="oBtn" onclick="showPol('occur')">Occurrence</button>
+      </div>
+      <div class="canvas-caption">Toggle between policy types to see exactly how each one handles late claims.</div>
+    </div>
+
+    <div class="policy-grid reveal">
+      <div class="pc-card"><div class="pc-top p1"><div class="pc-name">Claims-Made</div><div class="pc-sub">Most common for independent nurses · Lower start premium</div></div><div class="pc-body"><div class="pc-row"><div class="pc-dot"></div>Covers claims filed while the policy is active</div><div class="pc-row"><div class="pc-dot"></div>If cancelled, past incidents lose protection unless you buy tail coverage first</div><div class="pc-row"><div class="pc-dot"></div>Tail coverage = 200–250% of annual premium — plan for this before cancelling</div><div class="pc-row"><div class="pc-dot"></div>NSO and Proliability offer this type for independent nurses</div></div></div>
+      <div class="pc-card"><div class="pc-top p2"><div class="pc-name">Occurrence</div><div class="pc-sub">Permanent coverage for the policy period · Higher premium</div></div><div class="pc-body"><div class="pc-row"><div class="pc-dot"></div>Covers any incident during the policy period — even if a claim surfaces years later</div><div class="pc-row"><div class="pc-dot"></div>No tail coverage needed — protection is permanent for covered periods</div><div class="pc-row"><div class="pc-dot"></div>Higher annual premium but no tail cost when you retire or switch</div><div class="pc-row"><div class="pc-dot"></div>Less commonly available for independent contractors</div></div></div>
+    </div>
+
+    <div class="key-point reveal">
+      <p>The most important practical point: <em>if you have a claims-made policy and you cancel it, buy tail coverage first.</em> Malpractice claims are filed months or years after incidents. Without tail coverage, an incident from your coverage period is unprotected if a claim surfaces after cancellation. This is the most expensive surprise in independent nursing.</p>
+    </div>
+
+    <!-- QUICK CHECK 3 -->
+    <div class="quick-check reveal">
+      <div class="qc-header"><div><div class="qc-title">Quick Check 3</div><div class="qc-sub">Final check before the recap</div></div></div>
+      <div class="qc-question">Maya has a claims-made professional liability policy. She finds a better rate and wants to switch carriers. What must she do BEFORE cancelling her current policy?</div>
+      <div class="qc-options" id="qc3-opts">
+        <div class="qc-option" onclick="checkA(this,'qc3',false)"><div class="qc-mark"></div>Nothing — once her new policy is active the old one is no longer relevant</div>
+        <div class="qc-option" onclick="checkA(this,'qc3',false)"><div class="qc-mark"></div>Notify the State Board of Nursing that she is changing carriers</div>
+        <div class="qc-option" onclick="checkA(this,'qc3',true)"><div class="qc-mark"></div>Purchase tail coverage so incidents from her coverage period can still be claimed after the policy ends</div>
+      </div>
+      <div class="qc-feedback cfb" id="qc3-c">&#10003; Correct. Cancelling a claims-made policy without tail coverage leaves past incidents unprotected. Claims from a 2025 incident can arrive in 2027 — without tail coverage that claim has no protection after cancellation. Tail coverage typically costs 200–250% of the annual premium and is essential when switching or ending any claims-made policy.</div>
+      <div class="qc-feedback wfb" id="qc3-w">Not quite. With claims-made policies, cancellation ends protection for all past incidents unless tail coverage is purchased first. Malpractice claims routinely surface months or years after an incident. Before cancelling any claims-made policy, tail coverage must be in place.</div>
+      <button class="qc-reset" id="qc3-r" onclick="resetQ('qc3')">Try Again</button>
+    </div>
+
+    <!-- SECTION 05 — BUDGET -->
+    <div id="s05"></div>
+    <div class="yle-sec"><span class="yle-sec-idx">06</span><span class="yle-sec-label">Build Your Budget</span><span class="yle-sec-line"></span></div>
+    <div class="yle-read">
+      <h2>Build Your Insurance Budget — Live</h2>
+      <p>Select the coverage types that apply to your practice. The total updates in real time. Take this number to your CPA — every dollar is a business deduction.</p>
+    </div>
+
+    <div class="budget-calc reveal">
+      <div class="bc-title">Your Annual Insurance Budget</div>
+      <div class="bc-sub">Click each line to add or remove. Select everything that applies to how you practice independently.</div>
+      <div class="bc-items">
+        <div class="bc-item on" data-c="110" onclick="togBudget(this)"><div class="bc-cb">&#10003;</div><div class="bc-lbl">Professional Liability — required for every independent nurse</div><div class="bc-cost">$110/yr</div></div>
+        <div class="bc-item" data-c="700" onclick="togBudget(this)"><div class="bc-cb"></div><div class="bc-lbl">General Liability — if you see clients in person or attend events</div><div class="bc-cost">$700/yr</div></div>
+        <div class="bc-item" data-c="1000" onclick="togBudget(this)"><div class="bc-cb"></div><div class="bc-lbl">Cyber Liability — if you handle any PHI electronically</div><div class="bc-cost">$1,000/yr</div></div>
+        <div class="bc-item" data-c="2400" onclick="togBudget(this)"><div class="bc-cb"></div><div class="bc-lbl">Disability Insurance — income protection (3% of $80K estimate)</div><div class="bc-cost">$2,400/yr</div></div>
+      </div>
+      <div class="bc-total">
+        <div>
+          <div class="bc-tlbl">Your annual estimate</div>
+          <div class="bc-mo" id="bcMo">= $9 per month</div>
+          <div class="bc-ded">&#10003; 100% tax deductible as a business expense</div>
+        </div>
+        <div class="bc-tval" id="bcTot">$110</div>
+      </div>
+    </div>
+
+    <!-- CLOSING ANIMATION -->
+    <div class="yle-sec"><span class="yle-sec-idx">07</span><span class="yle-sec-label">Animated Recap</span><span class="yle-sec-line"></span></div>
+    <div class="yle-read">
+      <h2>Everything You Learned — Drawn for You</h2>
+      <p>The animation below builds your complete Chapter 5 protection map in real time. This is your spaced-recall moment before moving to Chapter 6.</p>
+    </div>
+    <div class="fig-label reveal">Figure 6 — Your Complete Protection Map: Animated Closing Summary</div>
+    <div class="canvas-wrap reveal">
+      <canvas id="clC" width="720" height="440"></canvas>
+      <div class="canvas-controls">
+        <button class="canvas-btn active" onclick="playCl()">&#9654; Play Summary</button>
+        <button class="canvas-btn" onclick="resetCl()">&#8635; Replay</button>
+      </div>
+      <div class="canvas-caption">Concepts from all five micro-lessons draw themselves in sequence. Watch for the key numbers from each section.</div>
+    </div>
+
+    <!-- SUMMARY -->
+    <div class="summary-box reveal">
+      <div class="summary-title">Chapter 5 — The Key Points</div>
+      <div class="summary-item"><div class="sum-bullet">1</div><div class="sum-text"><strong>Your employer coverage ends when you step outside your W-2 role.</strong> One PRN shift. One LNC case. One consulting hour. All of it requires your own policy.</div></div>
+      <div class="summary-item"><div class="sum-bullet">2</div><div class="sum-text"><strong>Professional liability starts at ~$110/year.</strong> Apply at NSO.com, Proliability.com, or cmfgroup.com in 10 minutes. Do it before your first independent engagement.</div></div>
+      <div class="summary-item"><div class="sum-bullet">3</div><div class="sum-text"><strong>Four coverage types:</strong> Professional Liability (everyone), General Liability (in-person), Cyber Liability (any PHI remotely), Disability (income protection).</div></div>
+      <div class="summary-item"><div class="sum-bullet">4</div><div class="sum-text"><strong>Claims-made policies need tail coverage at cancellation.</strong> 200–250% of annual premium. Plan for it before switching carriers or stopping independent practice.</div></div>
+      <div class="summary-item"><div class="sum-bullet">5</div><div class="sum-text"><strong>Every premium dollar is tax-deductible.</strong> The real after-tax cost is lower than the sticker price. This is a business expense, not a personal one.</div></div>
+      <div class="summary-item"><div class="sum-bullet">6</div><div class="sum-text"><strong>Maya's $18,000 lesson costs you $110/year to avoid.</strong> Get covered before your first client. Not after. The gap between "I should do that" and "I did that" is where liability lives.</div></div>
+    </div>
+
+    <!-- ACTION MISSION -->
+    <div class="action-mission">
+      <div class="am-lbl">Action Mission · Chapter 5</div>
+      <div class="am-title">Close your own coverage gap this week</div>
+      <div class="am-sub">Name the day you will apply for professional liability — and the provider (NSO, Proliability, or CM&amp;F). It takes about ten minutes and can be active the same day.</div>
+      <textarea class="am-area" data-key="action" placeholder="I will apply for professional liability at ____ on ____." oninput="yleSave('action',this.value)"></textarea>
+    </div>
+
+    <!-- CTA -->
+    <div class="chapter-cta">
+      <div class="cta-pre">Chapter 5 complete — your empire is protected</div>
+      <div class="cta-title">Continue to Chapter 6 — Breaking Into Health Tech</div>
+      <p class="cta-sub">The roles, the companies, the ATS game, and the exact strategy that gets experienced RNs hired at $130K–$185K.</p>
+    </div>
+
+    <!-- REFLECTION JOURNAL -->
+    <div class="rj">
+      <div class="rj-lbl">Reflection Journal · Chapter 5</div>
+      <div class="rj-title">Have you ever been exposed in your nursing career without realizing it? How do you feel about fixing it?</div>
+      <textarea class="rj-area" data-key="reflection" placeholder="Write a few honest sentences. Think of a time you were unprotected without knowing it — and what it means to finally be able to close that gap." oninput="yleSave('reflection',this.value)"></textarea>
+      <div class="rj-note">Your reflection saves automatically. Return to it once your policy is active.</div>
+    </div>
+
+    <div class="footer-credit">
+      Your License, Your Empire · Chapter 5 · Alexandra Desbas, MSN, RN · Nurse Empire Academy<br>
+      &copy; 2026 Nurse Empire Academy. All rights reserved. For enrolled students only.<br>
+      Insurance information is for general educational purposes only. Coverage needs vary. Consult a licensed insurance professional. Pricing estimates based on 2026 market rates.
+    </div>
+
+  </div><!-- /yle-body -->
+</div><!-- /yle -->
+
+<script>
+(function(){
+  var root = document.getElementById('yleRoot');
+  if(!root) return;
+  root.classList.add('yle-anim');
+
+  /* REVEAL — progressive enhancement */
+  function revealAll(){
+    root.classList.add('yle-shown');
+    root.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('visible'); });
+    root.querySelectorAll('.ins-card').forEach(function(c){ c.classList.add('vis'); });
+  }
+  if('IntersectionObserver' in window){
+    var ro = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('visible'); ro.unobserve(e.target); } });
+    },{threshold:0.12});
+    root.querySelectorAll('.reveal').forEach(function(el){ ro.observe(el); });
+    setTimeout(revealAll, 1100);
+    window.addEventListener('scroll', revealAll, { once:true, passive:true });
+    var ig = root.querySelector('#insGrid');
+    if(ig){
+      var co = new IntersectionObserver(function(e){ e.forEach(function(n){ if(n.isIntersecting){ root.querySelectorAll('.ins-card').forEach(function(c,i){ setTimeout(function(){ c.classList.add('vis'); }, i*120); }); co.disconnect(); } }); },{threshold:0.1});
+      co.observe(ig);
+    }
+  } else { revealAll(); }
+
+  /* TOC SMOOTH SCROLL */
+  root.querySelectorAll('.toc-item').forEach(function(a){
+    a.addEventListener('click', function(e){
+      e.preventDefault();
+      var t = document.getElementById(a.getAttribute('data-target'));
+      if(t){ var y = t.getBoundingClientRect().top + window.pageYOffset - 24; window.scrollTo({ top:y, behavior:'smooth' }); }
+    });
+  });
+
+  /* QUICK CHECK */
+  window.checkA = function(el,id,ok){
+    root.querySelectorAll('#'+id+'-opts .qc-option').forEach(function(o){ o.classList.add('disabled'); });
+    el.classList.add(ok?'correct':'wrong');
+    el.querySelector('.qc-mark').textContent = ok?'\u2713':'\u2717';
+    document.getElementById(id+(ok?'-c':'-w')).classList.add('show');
+    if(!ok) document.getElementById(id+'-r').classList.add('show');
+  };
+  window.resetQ = function(id){
+    root.querySelectorAll('#'+id+'-opts .qc-option').forEach(function(o){ o.classList.remove('disabled','correct','wrong'); o.querySelector('.qc-mark').textContent=''; });
+    document.getElementById(id+'-c').classList.remove('show');
+    document.getElementById(id+'-w').classList.remove('show');
+    document.getElementById(id+'-r').classList.remove('show');
+  };
+
+  /* BUDGET */
+  window.togBudget = function(el){ el.classList.toggle('on'); el.querySelector('.bc-cb').textContent = el.classList.contains('on')?'\u2713':''; updBudget(); };
+  function updBudget(){
+    var t = Array.prototype.slice.call(root.querySelectorAll('.bc-item.on')).reduce(function(s,el){ return s + parseInt(el.getAttribute('data-c')); }, 0);
+    document.getElementById('bcTot').textContent = '$' + t.toLocaleString();
+    document.getElementById('bcMo').textContent = '= $' + Math.round(t/12).toLocaleString() + ' per month';
+  }
+
+  /* MODULE STATE */
+  window.yleInt = function(card,type){
+    root.querySelectorAll('.int-card').forEach(function(c){ c.classList.remove('selected'); });
+    card.classList.add('selected');
+    try{ localStorage.setItem('nea_ch5_intention', type); }catch(e){}
+  };
+  window.yleFlip = function(card){
+    var t = card.querySelector('.shift-thinking');
+    card.classList.toggle('flipped');
+    if(t) t.textContent = card.classList.contains('flipped') ? t.getAttribute('data-new') : t.getAttribute('data-old');
+    try{ var s=[]; root.querySelectorAll('.shift-c').forEach(function(c,i){ if(c.classList.contains('flipped')) s.push(i); }); localStorage.setItem('nea_ch5_shifts', JSON.stringify(s)); }catch(e){}
+  };
+  window.yleSave = function(key,val){
+    try{ localStorage.setItem('nea_ch5_'+key, val); }catch(e){}
+    var n = document.getElementById('wbSaved');
+    if(n){ n.classList.add('show'); clearTimeout(n._t); n._t = setTimeout(function(){ n.classList.remove('show'); }, 1800); }
+  };
+  try{
+    root.querySelectorAll('[data-key]').forEach(function(el){ var v = localStorage.getItem('nea_ch5_'+el.getAttribute('data-key')); if(v) el.value = v; });
+    var intent = localStorage.getItem('nea_ch5_intention');
+    if(intent){ var ie = document.getElementById('int-'+intent); if(ie) ie.classList.add('selected'); }
+    var shifts = JSON.parse(localStorage.getItem('nea_ch5_shifts') || '[]');
+    root.querySelectorAll('.shift-c').forEach(function(c,i){ if(shifts.indexOf(i)!==-1){ c.classList.add('flipped'); var t=c.querySelector('.shift-thinking'); if(t) t.textContent=t.getAttribute('data-new'); } });
+  }catch(e){}
+
+  /* ===================== CANVAS ENGINE ===================== */
+  var GOLD='#C8A150', VIO='#9A86F0', TEAL='#3FC7B4', CORAL='#F0796B', BG='#0C0C0E', TXT='#EDEAE3';
+  function drawN(ctx,x,y,col,s){ col=col||TXT; s=s||1;
+    ctx.beginPath();ctx.arc(x,y-22*s,14*s,0,Math.PI*2);ctx.fillStyle=col;ctx.fill();
+    ctx.beginPath();ctx.arc(x,y+8*s,22*s,Math.PI,Math.PI*2);ctx.fillStyle=col;ctx.fill();
+    ctx.fillStyle=GOLD;ctx.fillRect(x-2.5*s,y-29*s,5*s,13*s);ctx.fillRect(x-7*s,y-23*s,14*s,5*s);
+  }
+  function rRect(ctx,x,y,w,h,r,fill,stroke){
+    ctx.beginPath();
+    if(ctx.roundRect)ctx.roundRect(x,y,w,h,r);
+    else{ctx.moveTo(x+r,y);ctx.lineTo(x+w-r,y);ctx.arcTo(x+w,y,x+w,y+r,r);ctx.lineTo(x+w,y+h-r);ctx.arcTo(x+w,y+h,x+w-r,y+h,r);ctx.lineTo(x+r,y+h);ctx.arcTo(x,y+h,x,y+h-r,r);ctx.lineTo(x,y+r);ctx.arcTo(x,y,x+r,y,r);ctx.closePath();}
+    if(fill){ctx.fillStyle=fill;ctx.fill();}if(stroke){ctx.strokeStyle=stroke;ctx.lineWidth=2;ctx.stroke();}
+  }
+
+  /* HOOK */
+  var hkC=document.getElementById('hookC'),hkX=hkC.getContext('2d'),hkF=0,hkT=null,hkN=280;
+  function drawHook(f){
+    var W=hkC.width,H=hkC.height,p=f/hkN;
+    hkX.clearRect(0,0,W,H);hkX.fillStyle=BG;hkX.fillRect(0,0,W,H);
+    hkX.fillStyle='rgba(200,161,80,0.15)';hkX.fillRect(40,22,W-80,4);
+    hkX.fillStyle=GOLD;hkX.fillRect(40,22,(W-80)*p,4);
+    var _hl,_hc;
+    if(p<0.25){_hl='Inside the hospital — employer shield active';_hc='rgba(255,255,255,0.75)';}
+    else if(p<0.52){_hl='Takes first 1099 case — exits employer shield';_hc='rgba(255,255,255,0.7)';}
+    else if(p<0.74){_hl='$18,000 out of pocket. No coverage. For a $300 case.';_hc='rgba(240,121,107,0.9)';}
+    else{_hl='$110/year prevents $18,000 in costs.';_hc='rgba(63,199,180,0.9)';}
+    hkX.font='600 14px Playfair Display,serif';hkX.fillStyle=_hc;hkX.textAlign='center';hkX.fillText(_hl,W/2,60);
+    if(p<=0.28){
+      var sp=Math.min(p/0.15,1);hkX.globalAlpha=sp;
+      rRect(hkX,60,100,200,200,8,'#1B1B21','rgba(154,134,240,0.4)');
+      hkX.font='bold 11px Inter,sans-serif';hkX.fillStyle=VIO;hkX.textAlign='center';hkX.fillText('HOSPITAL W-2',160,272);hkX.globalAlpha=1;
+      if(sp>0.4){var a=Math.min((sp-0.4)/0.4,1);hkX.globalAlpha=a;drawN(hkX,160,195);
+        hkX.beginPath();hkX.arc(160,195,50,0,Math.PI*2);hkX.strokeStyle='rgba(154,134,240,0.7)';hkX.lineWidth=4;hkX.stroke();
+        hkX.font='10px Inter,sans-serif';hkX.fillStyle=VIO;hkX.fillText('COVERED',160,145);hkX.globalAlpha=1;}
+    }
+    if(p>0.2&&p<=0.58){
+      var sp2=(p-0.2)/0.38,nX=180+sp2*110;
+      hkX.globalAlpha=Math.max(0,0.4-sp2*0.4);rRect(hkX,50,100,200,200,8,'#1B1B21','rgba(154,134,240,0.2)');hkX.globalAlpha=1;
+      var sa=Math.max(0,0.7-sp2*1.8);
+      if(sa>0){hkX.beginPath();hkX.arc(nX,200,46,0,Math.PI*2);hkX.strokeStyle='rgba(154,134,240,'+sa+')';hkX.lineWidth=4;hkX.stroke();}
+      drawN(hkX,nX,200);
+      if(sp2>0.35){var fa=(sp2-0.35)/0.4;hkX.globalAlpha=fa;rRect(hkX,420,145,180,90,8,'rgba(200,161,80,0.12)','rgba(200,161,80,0.5)');
+        hkX.font='bold 12px Inter,sans-serif';hkX.fillStyle=GOLD;hkX.textAlign='center';hkX.fillText('LNC CASE FILE',510,182);
+        hkX.font='11px Inter,sans-serif';hkX.fillStyle='rgba(255,255,255,0.5)';hkX.fillText('$300 · 4 hours',510,200);hkX.globalAlpha=1;}
+      if(sp2>0.65){var wa=(sp2-0.65)/0.35;hkX.fillStyle='rgba(240,121,107,'+wa+')';hkX.font='bold 12px Inter,sans-serif';hkX.textAlign='center';hkX.fillText('Leaving employer coverage zone...',W/2,320);}
+    }
+    if(p>0.5&&p<=0.78){
+      var sp3=(p-0.5)/0.28;drawN(hkX,220,210,'#9C988D');
+      hkX.beginPath();hkX.arc(220,210,48,0,Math.PI*2);hkX.strokeStyle='rgba(240,121,107,0.25)';hkX.setLineDash([4,4]);hkX.lineWidth=2;hkX.stroke();hkX.setLineDash([]);
+      hkX.font='bold 10px Inter,sans-serif';hkX.fillStyle='rgba(240,121,107,0.6)';hkX.textAlign='center';hkX.fillText('NO COVERAGE',220,162);
+      var lx=650-sp3*320;hkX.globalAlpha=sp3;rRect(hkX,lx,148,155,100,8,'rgba(240,121,107,0.12)','rgba(240,121,107,0.7)');
+      hkX.font='bold 12px Inter,sans-serif';hkX.fillStyle=CORAL;hkX.textAlign='center';hkX.fillText('COMPLAINT FILED',lx+78,178);
+      hkX.font='11px Inter,sans-serif';hkX.fillStyle='rgba(240,150,140,0.85)';hkX.fillText('Legal defense: $18,000',lx+78,196);hkX.fillText('Paid out of pocket',lx+78,212);hkX.globalAlpha=1;
+    }
+    if(p>0.72){
+      var sp4=(p-0.72)/0.28;drawN(hkX,280,210);
+      var layers=[{c:VIO,r:46},{c:TEAL,r:68},{c:GOLD,r:90}];
+      layers.slice(0,Math.ceil(sp4*3)).forEach(function(l,i){var lp=Math.min((sp4*3)-i,1);
+        hkX.beginPath();hkX.arc(280,210,l.r*lp,0,Math.PI*2);hkX.strokeStyle=l.c;hkX.lineWidth=5;hkX.stroke();hkX.fillStyle=l.c+'15';hkX.fill();});
+      if(sp4>0.65){var a4=(sp4-0.65)/0.35;hkX.globalAlpha=a4;rRect(hkX,420,150,230,110,10,'rgba(63,199,180,0.08)','rgba(63,199,180,0.4)');
+        hkX.font='bold 13px Inter,sans-serif';hkX.fillStyle=TEAL;hkX.textAlign='center';hkX.fillText('PROTECTED',535,178);
+        hkX.font='900 26px Playfair Display,serif';hkX.fillStyle='#fff';hkX.fillText('~$110/year',535,206);
+        hkX.font='11px Inter,sans-serif';hkX.fillStyle='rgba(255,255,255,0.45)';hkX.fillText('Apply at NSO.com · 10 minutes',535,226);hkX.globalAlpha=1;}
+    }
+  }
+  window.playHook=function(){if(hkT)clearInterval(hkT);hkF=0;hkT=setInterval(function(){drawHook(hkF++);if(hkF>hkN)clearInterval(hkT);},58);};
+  window.resetHook=function(){window.playHook();};
+  drawHook(48);
+
+  /* GAP */
+  var gpC=document.getElementById('gapC'),gpX=gpC.getContext('2d');
+  function drawGap(){
+    var W=gpC.width,H=gpC.height;gpX.fillStyle=BG;gpX.fillRect(0,0,W,H);
+    var segs=[{x:0,w:0.38,c:'rgba(154,134,240,0.18)',s:VIO,t:'W-2 EMPLOYMENT',sub:'Employer policy active'},{x:0.38,w:0.14,c:'rgba(240,121,107,0.14)',s:CORAL,t:'THE GAP',sub:'Zero coverage'},{x:0.52,w:0.48,c:'rgba(63,199,180,0.14)',s:TEAL,t:'INDEPENDENT PRACTICE',sub:'Your own policy required'}];
+    segs.forEach(function(sg){var x=sg.x*W+8,w=sg.w*W-16;rRect(gpX,x,16,w,H-32,8,sg.c,sg.s);
+      gpX.font='bold 11px Inter,sans-serif';gpX.fillStyle=sg.s;gpX.textAlign='center';gpX.fillText(sg.t,x+w/2,H/2-6);
+      gpX.font='10px Inter,sans-serif';gpX.fillStyle='rgba(255,255,255,0.4)';gpX.fillText(sg.sub,x+w/2,H/2+11);});
+  }
+  new IntersectionObserver(function(e){if(e[0].isIntersecting)drawGap();},{threshold:0.3}).observe(gpC);
+  drawGap();
+
+  /* LIABILITY */
+  var lbC=document.getElementById('liabC'),lbX=lbC.getContext('2d');
+  function drawLiab(){
+    var W=lbC.width,H=lbC.height;lbX.fillStyle=BG;lbX.fillRect(0,0,W,H);
+    var items=['Clinical errors in nursing practice','LNC case challenges from opposing counsel','Telehealth advice with adverse outcomes','Concierge care incidents','Clinical consulting professional errors'];
+    lbX.font='bold 11px Inter,sans-serif';lbX.fillStyle=VIO;lbX.textAlign='left';lbX.fillText('WHAT IT COVERS',36,34);
+    items.forEach(function(it,i){var y=54+i*44;rRect(lbX,26,y,280,36,6,'rgba(154,134,240,0.07)','rgba(154,134,240,0.2)');
+      lbX.font='12px Inter,sans-serif';lbX.fillStyle='rgba(255,255,255,0.65)';lbX.fillText(it,40,y+22);});
+    lbX.font='bold 11px Inter,sans-serif';lbX.fillStyle=GOLD;lbX.textAlign='center';lbX.fillText('YOUR COST 2026',460,34);
+    rRect(lbX,376,52,168,190,12,'rgba(200,161,80,0.08)','rgba(200,161,80,0.4)');
+    lbX.font='900 58px Playfair Display,serif';lbX.fillStyle=GOLD;lbX.textAlign='center';lbX.fillText('$110',460,136);
+    lbX.font='14px Inter,sans-serif';lbX.fillStyle='rgba(255,255,255,0.4)';lbX.fillText('per year',460,162);
+    lbX.font='11px Inter,sans-serif';lbX.fillStyle='rgba(255,255,255,0.3)';lbX.fillText('< $10/month',460,184);lbX.fillText('< Netflix',460,202);lbX.fillText('< 2 coffees',460,220);
+    lbX.font='bold 11px Inter,sans-serif';lbX.fillStyle=TEAL;lbX.textAlign='center';lbX.fillText('GET IT NOW',620,34);
+    [['NSO','nso.com',VIO],['Proliability','proliability.com',TEAL],['CM&F','cmfgroup.com',GOLD]].forEach(function(r,i){var y=54+i*78;
+      rRect(lbX,548,y,148,64,8,'rgba(255,255,255,0.03)','rgba(255,255,255,0.07)');
+      lbX.font='bold 15px Inter,sans-serif';lbX.fillStyle=r[2];lbX.textAlign='center';lbX.fillText(r[0],622,y+30);
+      lbX.font='11px Inter,sans-serif';lbX.fillStyle='rgba(255,255,255,0.3)';lbX.fillText(r[1],622,y+48);});
+    lbX.font='bold 10px Inter,sans-serif';lbX.fillStyle='rgba(63,199,180,0.6)';lbX.textAlign='center';lbX.fillText('Apply online · ~10 minutes · Active same day',620,292);
+  }
+  new IntersectionObserver(function(e){if(e[0].isIntersecting)drawLiab();},{threshold:0.2}).observe(lbC);
+  drawLiab();
+
+  /* SHIELD */
+  var shC=document.getElementById('shC'),shX=shC.getContext('2d'),shL=[];
+  var shD=[{c:VIO,r:50,lbl:'Professional Liability',cost:'$110/yr'},{c:TEAL,r:74,lbl:'General Liability',cost:'$700/yr'},{c:GOLD,r:98,lbl:'Cyber Liability',cost:'$1,000/yr'},{c:CORAL,r:122,lbl:'Disability',cost:'$2,400/yr'}];
+  function drawSh(){
+    var W=shC.width,H=shC.height,cx=W/2,cy=H/2+10;
+    shX.clearRect(0,0,W,H);shX.fillStyle=BG;shX.fillRect(0,0,W,H);
+    shD.forEach(function(d,i){if(shL.indexOf(i)===-1){shX.beginPath();shX.arc(cx,cy,d.r,0,Math.PI*2);shX.strokeStyle='rgba(255,255,255,0.06)';shX.lineWidth=3;shX.setLineDash([4,6]);shX.stroke();shX.setLineDash([]);}});
+    shL.forEach(function(i){var d=shD[i];shX.beginPath();shX.arc(cx,cy,d.r,0,Math.PI*2);shX.fillStyle=d.c+'14';shX.fill();shX.strokeStyle=d.c;shX.lineWidth=5;shX.stroke();
+      shX.font='bold 11px Inter,sans-serif';shX.fillStyle=d.c;shX.textAlign='center';shX.fillText(d.lbl,cx,cy-d.r-12);
+      shX.font='10px Inter,sans-serif';shX.fillStyle='rgba(255,255,255,0.35)';shX.fillText(d.cost,cx,cy-d.r+2);});
+    drawN(shX,cx,cy,TXT,1.1);
+    shX.font='bold 13px Inter,sans-serif';shX.textAlign='center';
+    if(shL.length===0){shX.fillStyle=CORAL;shX.fillText('No protection — add your first layer',cx,36);}
+    else if(shL.length===4){shX.fillStyle=TEAL;shX.fillText('Fully protected — empire secured',cx,36);}
+    else{shX.fillStyle=GOLD;shX.fillText(shL.length+' of 4 protection layers active',cx,36);}
+    var tot=shL.reduce(function(s,i){return s+[110,700,1000,2400][i];},0);
+    if(tot>0){shX.font='12px Inter,sans-serif';shX.fillStyle='rgba(255,255,255,0.3)';shX.textAlign='right';shX.fillText('~$'+tot.toLocaleString()+'/yr · 100% tax deductible',W-16,H-14);}
+  }
+  window.addL=function(i){if(shL.indexOf(i)===-1){shL.push(i);root.querySelectorAll('#shBtns .canvas-btn')[i].classList.add('active');drawSh();}};
+  window.resetSh=function(){shL=[];root.querySelectorAll('#shBtns .canvas-btn').forEach(function(b){b.classList.remove('active');});drawSh();};
+  new IntersectionObserver(function(e){if(e[0].isIntersecting)drawSh();},{threshold:0.1}).observe(shC);
+  drawSh();
+
+  /* POLICY */
+  var plC=document.getElementById('polC'),plX=plC.getContext('2d');
+  function drawPol(type){
+    var W=plC.width,H=plC.height,ys=['2024','2025','2026','2027','2028','2029'],xs=ys.map(function(_,i){return 80+i*116;}),ty=H/2,col=type==='claims'?VIO:TEAL;
+    plX.clearRect(0,0,W,H);plX.fillStyle=BG;plX.fillRect(0,0,W,H);
+    plX.font='bold 13px Inter,sans-serif';plX.fillStyle=col;plX.textAlign='center';plX.fillText(type==='claims'?'CLAIMS-MADE POLICY':'OCCURRENCE POLICY',W/2,28);
+    plX.strokeStyle='rgba(255,255,255,0.1)';plX.lineWidth=2;plX.beginPath();plX.moveTo(48,ty);plX.lineTo(W-28,ty);plX.stroke();
+    xs.forEach(function(x,i){plX.beginPath();plX.arc(x,ty,4,0,Math.PI*2);plX.fillStyle='rgba(255,255,255,0.2)';plX.fill();
+      plX.font='11px Inter,sans-serif';plX.fillStyle='rgba(255,255,255,0.35)';plX.textAlign='center';plX.fillText(ys[i],x,ty+22);});
+    plX.fillStyle=col+'1E';plX.fillRect(xs[0]-14,ty-56,xs[2]-xs[0]+28,56);plX.strokeStyle=col;plX.lineWidth=2;plX.strokeRect(xs[0]-14,ty-56,xs[2]-xs[0]+28,56);
+    plX.font='10px Inter,sans-serif';plX.fillStyle=col;plX.textAlign='center';plX.fillText('POLICY ACTIVE',(xs[0]+xs[2])/2,ty-40);plX.fillText('Premium paid',(xs[0]+xs[2])/2,ty-26);
+    plX.beginPath();plX.arc(xs[1],ty,10,0,Math.PI*2);plX.fillStyle=CORAL;plX.fill();plX.font='bold 10px Inter,sans-serif';plX.fillStyle=CORAL;plX.textAlign='center';plX.fillText('Incident 2025',xs[1],ty-16);
+    if(type==='claims'){
+      plX.beginPath();plX.arc(xs[2],ty,10,0,Math.PI*2);plX.fillStyle=TEAL;plX.fill();plX.font='bold 10px Inter,sans-serif';plX.fillStyle=TEAL;plX.textAlign='center';plX.fillText('Claim 2026',xs[2],ty-16);
+      plX.fillStyle='rgba(240,121,107,0.08)';plX.fillRect(xs[2]+20,ty-56,xs[4]-xs[2]-8,56);plX.font='9px Inter,sans-serif';plX.fillStyle='rgba(240,121,107,0.5)';plX.textAlign='center';plX.fillText('Cancelled — no tail',(xs[2]+xs[4])/2+10,ty-36);plX.fillText('coverage gap',(xs[2]+xs[4])/2+10,ty-24);
+      plX.beginPath();plX.arc(xs[4],ty,10,0,Math.PI*2);plX.fillStyle=CORAL;plX.fill();plX.font='bold 10px Inter,sans-serif';plX.fillStyle=CORAL;plX.textAlign='center';plX.fillText('Claim 2028 ✗',xs[4],ty-16);
+      plX.font='11px Inter,sans-serif';plX.fillStyle='rgba(255,255,255,0.32)';plX.textAlign='center';plX.fillText('Late claims unprotected without tail coverage',W/2,H-16);
+    } else {
+      plX.fillStyle='rgba(63,199,180,0.08)';plX.fillRect(xs[2]+20,ty-56,W-xs[2]-50,56);plX.font='9px Inter,sans-serif';plX.fillStyle='rgba(63,199,180,0.55)';plX.textAlign='center';plX.fillText('Permanent protection',(xs[2]+xs[5])/2,ty-36);plX.fillText('(no tail needed)',(xs[2]+xs[5])/2,ty-24);
+      [xs[2],xs[4]].forEach(function(x){plX.beginPath();plX.arc(x,ty,10,0,Math.PI*2);plX.fillStyle=TEAL;plX.fill();plX.font='bold 10px Inter,sans-serif';plX.fillStyle=TEAL;plX.textAlign='center';plX.fillText('Claim',x,ty-16);});
+      plX.font='11px Inter,sans-serif';plX.fillStyle='rgba(255,255,255,0.32)';plX.textAlign='center';plX.fillText('Incidents during the policy period are always covered — even years later',W/2,H-16);
+    }
+  }
+  window.showPol=function(t){document.getElementById('cBtn').classList.toggle('active',t==='claims');document.getElementById('oBtn').classList.toggle('active',t==='occur');drawPol(t);};
+  new IntersectionObserver(function(e){if(e[0].isIntersecting)drawPol('claims');},{threshold:0.2}).observe(plC);
+  drawPol('claims');
+
+  /* CLOSING */
+  var clCanvas=document.getElementById('clC'),clX=clCanvas.getContext('2d'),clF=0,clT=null,clN=300;
+  function drawCl(f){
+    var W=clCanvas.width,H=clCanvas.height,p=f/clN;
+    clX.clearRect(0,0,W,H);clX.fillStyle=BG;clX.fillRect(0,0,W,H);
+    clX.globalAlpha=Math.min(p/0.07,1);clX.font='600 15px Playfair Display,serif';clX.fillStyle=GOLD;clX.textAlign='center';clX.fillText('YOUR CHAPTER 5 PROTECTION MAP',W/2,36);clX.globalAlpha=1;
+    var cx=W/2,cy=225;
+    var layers=[{c:VIO,r:50,lbl:'Professional Liability',cost:'~$110/yr',sa:0.1},{c:TEAL,r:74,lbl:'General Liability',cost:'~$700/yr',sa:0.28},{c:GOLD,r:98,lbl:'Cyber Liability',cost:'~$1,000/yr',sa:0.46},{c:CORAL,r:122,lbl:'Disability',cost:'~$2,400/yr',sa:0.64}];
+    layers.forEach(function(l,idx){
+      if(p>l.sa){var lp=Math.min((p-l.sa)/0.12,1);clX.beginPath();clX.arc(cx,cy,l.r*lp,0,Math.PI*2);clX.strokeStyle=l.c;clX.lineWidth=5;clX.stroke();clX.fillStyle=l.c+'12';clX.fill();
+        if(lp>0.75){clX.globalAlpha=(lp-0.75)/0.25;clX.font='bold 11px Inter,sans-serif';clX.fillStyle=l.c;clX.textAlign='left';clX.fillText(l.lbl,cx+l.r+18,cy-(1.5-idx)*32);clX.font='10px Inter,sans-serif';clX.fillStyle='rgba(255,255,255,0.35)';clX.fillText(l.cost,cx+l.r+18,cy-(1.5-idx)*32+14);clX.globalAlpha=1;}}
+    });
+    drawN(clX,cx,cy,TXT,1.1);
+    if(p>0.82){var a=(p-0.82)/0.18;
+      var stats=[{v:'$110',l:'min/year',c:VIO},{v:'10 min',l:'to apply',c:TEAL},{v:'100%',l:'deductible',c:GOLD},{v:'Day 1',l:'active',c:CORAL}];
+      stats.forEach(function(s,i){var sx=56+i*158,sa=Math.min((a-i*0.1)/0.2,1);if(sa>0){clX.globalAlpha=sa;rRect(clX,sx,H-88,140,70,8,'rgba(255,255,255,0.04)','rgba(255,255,255,0.07)');clX.font='900 22px Playfair Display,serif';clX.fillStyle=s.c;clX.textAlign='center';clX.fillText(s.v,sx+70,H-52);clX.font='11px Inter,sans-serif';clX.fillStyle='rgba(255,255,255,0.35)';clX.fillText(s.l,sx+70,H-34);clX.globalAlpha=1;}});}
+    if(p>0.94){var a2=(p-0.94)/0.06;clX.globalAlpha=a2;clX.font='bold 14px Inter,sans-serif';clX.fillStyle=TEAL;clX.textAlign='center';clX.fillText('Protected · Professional · Ready for Chapter 6',W/2,H-100);clX.globalAlpha=1;}
+  }
+  window.playCl=function(){if(clT)clearInterval(clT);clF=0;clT=setInterval(function(){drawCl(clF++);if(clF>clN)clearInterval(clT);},55);};
+  window.resetCl=function(){if(clT)clearInterval(clT);clF=0;drawCl(0);};
+  drawCl(0);
+  new IntersectionObserver(function(e){if(e[0].isIntersecting)window.playCl();},{threshold:0.4}).observe(clCanvas);
+})();
+</script>
+<!-- =========================== PASTE END =========================== -->
+
+</body>
+</html>
